@@ -1,9 +1,7 @@
 'use client';
 
 import Image from "next/image";
-import { 
-  Box, Typography, Paper
-} from '@mui/material';
+import { Box, Typography, Paper } from '@mui/material';
 import { useState, useEffect } from "react";
 import { Book, getBooks } from "./actions/bookActions";
 

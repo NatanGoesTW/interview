@@ -2,10 +2,9 @@
 
 import Image from "next/image";
 import { 
-  Box, TextField, Button, Typography, Paper, IconButton, 
-  Dialog, DialogTitle, DialogContent, DialogActions 
+  Box, Typography, Paper
 } from '@mui/material';
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Book, getBooks } from "./actions/bookActions";
 
 export default function Home() {
@@ -20,7 +19,7 @@ export default function Home() {
     }
   }
 
-  useState(() => {
+  useEffect(() => {
     loadBooks();
   }, []);
 

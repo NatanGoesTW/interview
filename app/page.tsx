@@ -25,7 +25,7 @@ export default function Home() {
   }, []);
 
   return (
-    <Box sx={{ maxWidth: 800, mx: 'auto', mt: 4, p: 2 }}>
+    <Box sx={{ maxWidth: 800, width: '100%', mx: 'auto', mt: 4, p: 2 }}>
       <Typography variant="h4" sx={{ fontWeight: 'bold' }} gutterBottom color="primary">
         Book Library
       </Typography>
